@@ -79,16 +79,25 @@ a {
   font-size: 1.2rem;
 }
 
-.brand-badge {
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
+.brand-logo {
+  width: 38px;
+  height: 38px;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--accent), #3b82f6);
-  color: #06101f;
-  font-weight: 800;
-  letter-spacing: -0.02em;
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+
+.contact-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.inline-logo {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  object-fit: cover;
 }
 
 .brand-text span {
@@ -442,23 +451,58 @@ a {
   border-color: var(--accent);
 }
 
-/* Platforms & Privacy */
-.portal-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-bottom: 2rem;
+/* Secondary Game Card */
+.more-games {
+  margin-top: 3rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border);
 }
 
-.portal-pill {
-  padding: 0.55rem 1.05rem;
-  border-radius: 999px;
+.more-games-head {
+  margin-bottom: 1.25rem;
+}
+
+.more-games-head h3 {
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+.secondary-game-card {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 1.75rem;
+  align-items: center;
   background: var(--surface);
   border: 1px solid var(--border);
-  font-weight: 600;
-  font-size: 0.92rem;
+  border-radius: var(--radius);
+  padding: 1.15rem;
 }
 
+.secondary-game-media {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #050912;
+}
+
+.secondary-game-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.secondary-game-body h4 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.secondary-game-body p {
+  color: var(--muted);
+  margin: 0 0 1.15rem;
+  font-size: 0.95rem;
+}
+
+/* Privacy */
 .privacy-box {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -535,6 +579,7 @@ a {
 @media (max-width: 880px) {
   .hero-grid,
   .game-showcase,
+  .secondary-game-card,
   .contact-wrap,
   .cards-3 {
     grid-template-columns: 1fr;
